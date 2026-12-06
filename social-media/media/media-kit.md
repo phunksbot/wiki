@@ -25,7 +25,11 @@ Just Right Click and Save, then zoom in to the max.
 <summary>DOWNLOAD 04b_30 FONT</summary>
 
 [https://dl.dafont.com/dl/?f=04b\_30](https://dl.dafont.com/dl/?f=04b_30)
+Make Phunky text without installing anything: on DafontStyle you can type your own words in 04b_30 (try "PHUNKS NOT DEAD"), see the full character map, and save the result as a transparent PNG or SVG. Handy for banners, memes and PFP headers when you just need a few words in the Phunks style.
 
+https://dafontstyle.io/download/04b_30-font-style.html
+
+<figure><img src="https://img.dafontstyle.io/2024/07/04b_30-Font.webp" alt="04b_30 pixel font preview on DafontStyle"><figcaption><p>04b_30 live preview on DafontStyle</p></figcaption></figure>
 </details>
 
 ***
